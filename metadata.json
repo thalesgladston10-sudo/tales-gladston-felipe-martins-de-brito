@@ -1,0 +1,8 @@
+{
+  "name": "MarketCompare ",
+  "description": "Um assistente inteligente de compras que compara preços entre diferentes supermercados para garantir que você economize sempre.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
